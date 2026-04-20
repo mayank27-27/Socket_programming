@@ -1,0 +1,329 @@
+2026-04-10 09:32:20,571 [ERROR] MainThread — SSL certificate/key not found at /Users/apple/Desktop/music_streaming/server/certs/server.crt / /Users/apple/Desktop/music_streaming/server/certs/server.key
+Run:  openssl req -x509 -newkey rsa:4096 -keyout server/certs/server.key -out server/certs/server.crt -days 365 -nodes -subj '/CN=localhost'
+2026-04-10 09:38:04,129 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 09:42:36,819 [INFO] client-127.0.0.1:64339 — Connection from 127.0.0.1:64339
+2026-04-10 09:42:36,820 [INFO] MainThread — Spawned thread for 127.0.0.1:64339 (active=1)
+2026-04-10 09:42:36,822 [WARNING] client-127.0.0.1:64339 — Auth failure for 'mayank': Invalid username or password
+2026-04-10 09:42:44,220 [INFO] client-127.0.0.1:64339 — User 'mayank' authenticated (REGISTER) from 127.0.0.1:64339
+2026-04-10 09:42:45,011 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 09:42:50,254 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_SONGS ['Rock']
+2026-04-10 09:42:59,680 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_SONGS ['Jazz']
+2026-04-10 09:43:04,042 [INFO] client-127.0.0.1:64339 — [mayank] CMD: PLAY ['jazz_002']
+2026-04-10 09:43:23,080 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 09:43:24,380 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 09:43:25,553 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 09:58:02,596 [INFO] client-127.0.0.1:64339 — [mayank] CMD: LOGOUT []
+2026-04-10 09:58:02,602 [WARNING] client-127.0.0.1:64339 — Connection 127.0.0.1:64339 dropped: Client logged out
+2026-04-10 09:58:02,607 [INFO] client-127.0.0.1:64339 — Disconnected 127.0.0.1:64339 (user=mayank)
+2026-04-10 10:39:14,222 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 10:39:40,908 [INFO] client-127.0.0.1:64587 — Connection from 127.0.0.1:64587
+2026-04-10 10:39:40,908 [INFO] MainThread — Spawned thread for 127.0.0.1:64587 (active=1)
+2026-04-10 10:39:41,287 [INFO] client-127.0.0.1:64587 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:64587
+2026-04-10 10:39:42,146 [INFO] client-127.0.0.1:64587 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 10:39:45,183 [INFO] client-127.0.0.1:64587 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 10:39:46,152 [INFO] client-127.0.0.1:64587 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 10:43:44,883 [INFO] client-127.0.0.1:64587 — [mayank] CMD: LOGOUT []
+2026-04-10 10:43:44,885 [WARNING] client-127.0.0.1:64587 — Connection 127.0.0.1:64587 dropped: Client logged out
+2026-04-10 10:43:44,888 [INFO] client-127.0.0.1:64587 — Disconnected 127.0.0.1:64587 (user=mayank)
+2026-04-10 10:43:54,558 [INFO] MainThread — Server shutting down…
+2026-04-10 10:43:58,639 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 10:44:16,784 [INFO] client-127.0.0.1:64758 — Connection from 127.0.0.1:64758
+2026-04-10 10:44:16,784 [INFO] MainThread — Spawned thread for 127.0.0.1:64758 (active=1)
+2026-04-10 10:44:31,833 [INFO] client-127.0.0.1:64758 — Disconnected 127.0.0.1:64758 (user=None)
+2026-04-10 10:45:18,458 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 10:45:41,414 [INFO] client-127.0.0.1:64789 — Connection from 127.0.0.1:64789
+2026-04-10 10:45:41,415 [INFO] MainThread — Spawned thread for 127.0.0.1:64789 (active=1)
+2026-04-10 10:45:41,792 [INFO] client-127.0.0.1:64789 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:64789
+2026-04-10 10:45:42,627 [INFO] client-127.0.0.1:64789 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 10:45:45,131 [INFO] client-127.0.0.1:64789 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 10:45:49,372 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:51,547 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:51,707 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:51,835 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:52,653 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:52,789 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:56,147 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:56,685 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PLAY ['Vaadi Pulla Vaadi - SenSongsMp3.Co']
+2026-04-10 10:45:57,547 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PAUSE []
+2026-04-10 10:45:58,014 [INFO] client-127.0.0.1:64789 — [mayank] CMD: PAUSE []
+2026-04-10 10:47:08,287 [INFO] client-127.0.0.1:64789 — [mayank] CMD: LOGOUT []
+2026-04-10 10:47:08,289 [WARNING] client-127.0.0.1:64789 — Connection 127.0.0.1:64789 dropped: Client logged out
+2026-04-10 10:47:08,290 [INFO] client-127.0.0.1:64789 — Disconnected 127.0.0.1:64789 (user=mayank)
+2026-04-10 10:47:18,029 [INFO] client-127.0.0.1:64797 — Connection from 127.0.0.1:64797
+2026-04-10 10:47:18,029 [INFO] MainThread — Spawned thread for 127.0.0.1:64797 (active=1)
+2026-04-10 10:47:18,410 [INFO] client-127.0.0.1:64797 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:64797
+2026-04-10 10:47:19,163 [INFO] client-127.0.0.1:64797 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 10:47:20,610 [INFO] client-127.0.0.1:64797 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 10:47:24,308 [INFO] client-127.0.0.1:64797 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:47:24,423 [INFO] client-127.0.0.1:64797 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:47:24,601 [INFO] client-127.0.0.1:64797 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:47:25,337 [INFO] client-127.0.0.1:64797 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:47:41,529 [INFO] client-127.0.0.1:64797 — Disconnected 127.0.0.1:64797 (user=mayank)
+2026-04-10 10:47:55,248 [INFO] MainThread — Server shutting down…
+2026-04-10 10:51:05,200 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 10:51:27,670 [INFO] client-127.0.0.1:64840 — Connection from 127.0.0.1:64840
+2026-04-10 10:51:27,670 [INFO] MainThread — Spawned thread for 127.0.0.1:64840 (active=1)
+2026-04-10 10:51:28,047 [INFO] client-127.0.0.1:64840 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:64840
+2026-04-10 10:51:28,870 [INFO] client-127.0.0.1:64840 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 10:51:30,578 [INFO] client-127.0.0.1:64840 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 10:51:33,991 [INFO] client-127.0.0.1:64840 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:51:34,120 [INFO] client-127.0.0.1:64840 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:51:34,231 [INFO] client-127.0.0.1:64840 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 10:51:50,303 [INFO] client-127.0.0.1:64840 — Disconnected 127.0.0.1:64840 (user=mayank)
+2026-04-10 11:12:09,140 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 11:12:34,254 [INFO] client-127.0.0.1:64941 — Connection from 127.0.0.1:64941
+2026-04-10 11:12:34,254 [INFO] MainThread — Spawned thread for 127.0.0.1:64941 (active=1)
+2026-04-10 11:12:34,631 [INFO] client-127.0.0.1:64941 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:64941
+2026-04-10 11:12:35,483 [INFO] client-127.0.0.1:64941 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 11:12:38,217 [INFO] client-127.0.0.1:64941 — [mayank] CMD: LIST_SONGS ['Rock']
+2026-04-10 11:12:40,297 [INFO] client-127.0.0.1:64941 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 11:12:42,928 [INFO] client-127.0.0.1:64941 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:12:43,072 [INFO] client-127.0.0.1:64941 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:12:43,257 [INFO] client-127.0.0.1:64941 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:13:01,941 [INFO] client-127.0.0.1:64941 — Disconnected 127.0.0.1:64941 (user=mayank)
+2026-04-10 11:20:17,370 [INFO] client-127.0.0.1:64985 — Connection from 127.0.0.1:64985
+2026-04-10 11:20:17,371 [INFO] MainThread — Spawned thread for 127.0.0.1:64985 (active=1)
+2026-04-10 11:20:34,906 [INFO] client-127.0.0.1:64985 — Disconnected 127.0.0.1:64985 (user=None)
+2026-04-10 11:21:37,949 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 11:22:07,525 [INFO] client-127.0.0.1:65018 — Connection from 127.0.0.1:65018
+2026-04-10 11:22:07,526 [INFO] MainThread — Spawned thread for 127.0.0.1:65018 (active=1)
+2026-04-10 11:22:42,040 [INFO] client-127.0.0.1:65018 — Disconnected 127.0.0.1:65018 (user=None)
+2026-04-10 11:39:48,108 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 11:40:12,397 [INFO] client-127.0.0.1:65132 — Connection from 127.0.0.1:65132
+2026-04-10 11:40:12,397 [INFO] MainThread — Spawned thread for 127.0.0.1:65132 (active=1)
+2026-04-10 11:40:27,440 [INFO] client-127.0.0.1:65132 — Disconnected 127.0.0.1:65132 (user=None)
+2026-04-10 11:43:50,912 [INFO] client-127.0.0.1:65149 — Connection from 127.0.0.1:65149
+2026-04-10 11:43:50,913 [INFO] MainThread — Spawned thread for 127.0.0.1:65149 (active=1)
+2026-04-10 11:43:51,295 [INFO] client-127.0.0.1:65149 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:65149
+2026-04-10 11:43:52,063 [INFO] client-127.0.0.1:65149 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 11:43:56,347 [INFO] client-127.0.0.1:65149 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 11:48:54,739 [INFO] client-127.0.0.1:65149 — [mayank] CMD: LOGOUT []
+2026-04-10 11:48:54,740 [WARNING] client-127.0.0.1:65149 — Connection 127.0.0.1:65149 dropped: Client logged out
+2026-04-10 11:48:54,741 [INFO] client-127.0.0.1:65149 — Disconnected 127.0.0.1:65149 (user=mayank)
+2026-04-10 11:49:07,216 [INFO] MainThread — Server shutting down…
+2026-04-10 11:50:53,854 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 11:51:32,114 [INFO] client-127.0.0.1:65200 — Connection from 127.0.0.1:65200
+2026-04-10 11:51:32,115 [INFO] MainThread — Spawned thread for 127.0.0.1:65200 (active=1)
+2026-04-10 11:51:32,492 [INFO] client-127.0.0.1:65200 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:65200
+2026-04-10 11:51:33,312 [INFO] client-127.0.0.1:65200 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 11:51:36,009 [INFO] client-127.0.0.1:65200 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 11:51:45,879 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:51,916 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:53,596 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:54,629 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:54,858 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:55,046 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:55,232 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:55,411 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:51:58,860 [INFO] client-127.0.0.1:65200 — [mayank] CMD: PAUSE []
+2026-04-10 11:51:59,933 [INFO] client-127.0.0.1:65200 — Disconnected 127.0.0.1:65200 (user=mayank)
+2026-04-10 11:57:05,909 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 11:57:48,110 [INFO] client-127.0.0.1:65240 — Connection from 127.0.0.1:65240
+2026-04-10 11:57:48,111 [INFO] MainThread — Spawned thread for 127.0.0.1:65240 (active=1)
+2026-04-10 11:57:48,487 [INFO] client-127.0.0.1:65240 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:65240
+2026-04-10 11:57:49,302 [INFO] client-127.0.0.1:65240 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 11:57:51,171 [INFO] client-127.0.0.1:65240 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 11:57:52,799 [INFO] client-127.0.0.1:65240 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:58:08,656 [INFO] client-127.0.0.1:65240 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 11:59:25,179 [INFO] client-127.0.0.1:65240 — [mayank] CMD: STOP []
+2026-04-10 11:59:28,043 [INFO] client-127.0.0.1:65240 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:00:11,396 [INFO] client-127.0.0.1:65240 — [mayank] CMD: STOP []
+2026-04-10 12:04:44,335 [INFO] client-127.0.0.1:65240 — Disconnected 127.0.0.1:65240 (user=mayank)
+2026-04-10 12:05:45,423 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 12:06:13,966 [INFO] client-127.0.0.1:65366 — Connection from 127.0.0.1:65366
+2026-04-10 12:06:13,966 [INFO] MainThread — Spawned thread for 127.0.0.1:65366 (active=1)
+2026-04-10 12:06:14,344 [INFO] client-127.0.0.1:65366 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:65366
+2026-04-10 12:06:15,167 [INFO] client-127.0.0.1:65366 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 12:06:16,969 [INFO] client-127.0.0.1:65366 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 12:06:23,621 [INFO] client-127.0.0.1:65366 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:06:34,092 [INFO] client-127.0.0.1:65366 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:06:50,510 [INFO] client-127.0.0.1:65366 — [mayank] CMD: STOP []
+2026-04-10 12:11:58,027 [INFO] client-127.0.0.1:65366 — [mayank] CMD: LOGOUT []
+2026-04-10 12:11:58,030 [WARNING] client-127.0.0.1:65366 — Connection 127.0.0.1:65366 dropped: Client logged out
+2026-04-10 12:11:58,034 [INFO] client-127.0.0.1:65366 — Disconnected 127.0.0.1:65366 (user=mayank)
+2026-04-10 12:14:52,311 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 12:15:36,402 [INFO] client-127.0.0.1:65424 — Connection from 127.0.0.1:65424
+2026-04-10 12:15:36,402 [INFO] MainThread — Spawned thread for 127.0.0.1:65424 (active=1)
+2026-04-10 12:15:36,780 [INFO] client-127.0.0.1:65424 — User 'mayank' authenticated (LOGIN) from 127.0.0.1:65424
+2026-04-10 12:15:37,586 [INFO] client-127.0.0.1:65424 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 12:15:40,043 [INFO] client-127.0.0.1:65424 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 12:15:43,999 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:17:49,364 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:17:52,064 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 12:17:59,495 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PAUSE []
+2026-04-10 12:18:05,914 [INFO] client-127.0.0.1:65424 — [mayank] CMD: RESUME []
+2026-04-10 12:18:37,377 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PAUSE []
+2026-04-10 12:19:51,945 [INFO] client-127.0.0.1:65424 — [mayank] CMD: RESUME []
+2026-04-10 12:19:59,578 [INFO] client-127.0.0.1:65424 — [mayank] CMD: PAUSE []
+2026-04-10 13:26:47,322 [INFO] client-127.0.0.1:65424 — Disconnected 127.0.0.1:65424 (user=mayank)
+2026-04-10 13:33:20,543 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 13:33:51,842 [INFO] client-172.16.130.58:56856 — Connection from 172.16.130.58:56856
+2026-04-10 13:33:51,843 [INFO] MainThread — Spawned thread for 172.16.130.58:56856 (active=1)
+2026-04-10 13:33:52,240 [INFO] client-172.16.130.58:56856 — User 'mayank' authenticated (LOGIN) from 172.16.130.58:56856
+2026-04-10 13:33:53,352 [INFO] client-172.16.130.58:56856 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 13:34:02,274 [INFO] client-172.16.130.58:56856 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 13:34:10,759 [INFO] client-172.16.130.58:56856 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 13:35:27,563 [INFO] client-172.16.130.58:56856 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 13:35:32,475 [INFO] client-172.16.130.58:56856 — [mayank] CMD: PAUSE []
+2026-04-10 13:41:24,956 [INFO] client-172.16.130.58:56856 — Disconnected 172.16.130.58:56856 (user=mayank)
+2026-04-10 14:10:00,307 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 14:24:27,352 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 14:24:38,844 [INFO] client-10.20.204.65:50106 — Connection from 10.20.204.65:50106
+2026-04-10 14:24:38,844 [INFO] MainThread — Spawned thread for 10.20.204.65:50106 (active=1)
+2026-04-10 14:24:39,242 [INFO] client-10.20.204.65:50106 — User 'mayank' authenticated (LOGIN) from 10.20.204.65:50106
+2026-04-10 14:24:39,979 [INFO] client-10.20.204.65:50106 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:24:47,656 [INFO] client-10.20.204.65:50106 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:26:37,787 [INFO] client-10.20.205.79:52436 — Connection from 10.20.205.79:52436
+2026-04-10 14:26:37,787 [INFO] MainThread — Spawned thread for 10.20.205.79:52436 (active=2)
+2026-04-10 14:26:38,188 [INFO] client-10.20.205.79:52436 — User 'mayank' authenticated (LOGIN) from 10.20.205.79:52436
+2026-04-10 14:26:39,282 [INFO] client-10.20.205.79:52436 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:26:46,693 [INFO] client-10.20.205.79:52436 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 14:26:55,048 [INFO] client-10.20.205.79:52436 — [mayank] CMD: PLAY ['classical']
+2026-04-10 14:27:08,554 [INFO] client-10.20.205.79:52436 — [mayank] CMD: PLAY ['classical']
+2026-04-10 14:27:10,217 [INFO] client-10.20.205.79:52436 — [mayank] CMD: PAUSE []
+2026-04-10 14:28:49,742 [INFO] client-10.20.204.65:50106 — Disconnected 10.20.204.65:50106 (user=mayank)
+2026-04-10 14:29:10,570 [INFO] client-10.20.204.65:50108 — Connection from 10.20.204.65:50108
+2026-04-10 14:29:10,570 [INFO] MainThread — Spawned thread for 10.20.204.65:50108 (active=2)
+2026-04-10 14:29:10,964 [INFO] client-10.20.204.65:50108 — User 'vivyn' authenticated (REGISTER) from 10.20.204.65:50108
+2026-04-10 14:29:11,730 [INFO] client-10.20.204.65:50108 — [vivyn] CMD: LIST_CATEGORIES []
+2026-04-10 14:29:16,464 [INFO] client-10.20.204.65:50108 — [vivyn] CMD: LIST_CATEGORIES []
+2026-04-10 14:33:44,651 [INFO] client-10.20.204.65:50108 — Disconnected 10.20.204.65:50108 (user=vivyn)
+2026-04-10 14:33:54,017 [INFO] client-10.20.204.65:50113 — Connection from 10.20.204.65:50113
+2026-04-10 14:33:54,017 [INFO] MainThread — Spawned thread for 10.20.204.65:50113 (active=2)
+2026-04-10 14:33:54,414 [WARNING] client-10.20.204.65:50113 — Auth failure for 'vivyn': Invalid username or password
+2026-04-10 14:34:00,425 [INFO] client-10.20.204.65:50113 — User 'vivyn' authenticated (LOGIN) from 10.20.204.65:50113
+2026-04-10 14:34:01,183 [INFO] client-10.20.204.65:50113 — [vivyn] CMD: LIST_CATEGORIES []
+2026-04-10 14:34:08,108 [INFO] client-10.20.204.65:50113 — [vivyn] CMD: LIST_CATEGORIES []
+2026-04-10 14:34:08,816 [INFO] client-10.20.204.65:50113 — [vivyn] CMD: LIST_CATEGORIES []
+2026-04-10 14:34:52,369 [INFO] client-10.20.204.65:50113 — Disconnected 10.20.204.65:50113 (user=vivyn)
+2026-04-10 14:39:46,071 [INFO] client-10.20.204.65:50115 — Connection from 10.20.204.65:50115
+2026-04-10 14:39:46,072 [INFO] MainThread — Spawned thread for 10.20.204.65:50115 (active=2)
+2026-04-10 14:39:46,464 [INFO] client-10.20.204.65:50115 — User 'mayank' authenticated (LOGIN) from 10.20.204.65:50115
+2026-04-10 14:39:47,244 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:48,982 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:49,658 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:49,807 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:49,955 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:50,828 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:50,934 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:51,010 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:51,196 [INFO] client-10.20.204.65:50115 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 14:39:58,515 [INFO] client-10.20.204.65:50115 — Disconnected 10.20.204.65:50115 (user=mayank)
+2026-04-10 15:03:12,058 [INFO] client-10.20.204.52:56516 — Connection from 10.20.204.52:56516
+2026-04-10 15:03:12,060 [INFO] MainThread — Spawned thread for 10.20.204.52:56516 (active=2)
+2026-04-10 15:03:12,489 [INFO] client-10.20.204.52:56516 — User 'mayank' authenticated (LOGIN) from 10.20.204.52:56516
+2026-04-10 15:03:13,427 [INFO] client-10.20.204.52:56516 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:03:15,345 [INFO] client-10.20.204.52:56516 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:03:17,617 [INFO] client-10.20.204.52:56516 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:03:20,723 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:03:24,584 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:03:28,163 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:03:31,642 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:03:59,088 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:04:01,544 [INFO] client-10.20.204.52:56516 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 15:04:12,419 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:04:15,077 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:04:17,629 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:04:50,097 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:04:54,385 [INFO] client-10.20.204.52:56516 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:05:21,629 [INFO] client-10.20.204.52:56516 — Disconnected 10.20.204.52:56516 (user=mayank)
+2026-04-10 15:09:29,907 [INFO] client-10.20.204.52:56530 — Connection from 10.20.204.52:56530
+2026-04-10 15:09:29,907 [INFO] MainThread — Spawned thread for 10.20.204.52:56530 (active=2)
+2026-04-10 15:09:30,364 [INFO] client-10.20.204.52:56530 — User 'mayank' authenticated (LOGIN) from 10.20.204.52:56530
+2026-04-10 15:09:31,380 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:09:33,024 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:09:38,143 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['classical']
+2026-04-10 15:09:53,290 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:09:55,055 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:09:56,415 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:10:00,048 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:10:06,605 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PAUSE []
+2026-04-10 15:13:36,771 [INFO] client-10.20.204.65:50158 — Connection from 10.20.204.65:50158
+2026-04-10 15:13:36,771 [INFO] MainThread — Spawned thread for 10.20.204.65:50158 (active=3)
+2026-04-10 15:13:37,166 [INFO] client-10.20.204.65:50158 — User 'mayank' authenticated (LOGIN) from 10.20.204.65:50158
+2026-04-10 15:13:38,248 [INFO] client-10.20.204.65:50158 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:13:41,043 [INFO] client-10.20.204.65:50158 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:13:49,225 [INFO] client-10.20.204.65:50158 — Disconnected 10.20.204.65:50158 (user=mayank)
+2026-04-10 15:25:15,698 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:25:16,843 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:25:17,252 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:25:17,971 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Rock']
+2026-04-10 15:25:18,687 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:25:19,520 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:25:20,534 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Rock']
+2026-04-10 15:25:28,516 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['linkin-park_in-the-end']
+2026-04-10 15:25:31,587 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_ADD ['linkin-park_in-the-end']
+2026-04-10 15:25:31,650 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:25:42,534 [INFO] client-10.20.204.52:56530 — [mayank] CMD: SEARCH ['linkin']
+2026-04-10 15:26:29,138 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Classical']
+2026-04-10 15:26:29,748 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:26:30,274 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:26:31,279 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 15:26:33,028 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:26:33,950 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Jazz']
+2026-04-10 15:27:17,996 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['City-Of-Stars']
+2026-04-10 15:27:18,024 [INFO] stream-mayank-City-Of-Stars — [mayank] Auto-playing next: linkin-park_in-the-end
+2026-04-10 15:27:21,084 [INFO] client-10.20.204.52:56530 — [mayank] CMD: STOP []
+2026-04-10 15:27:23,919 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:26,590 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['Rock']
+2026-04-10 15:27:29,761 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_ADD ['linkin-park_in-the-end']
+2026-04-10 15:27:29,772 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:32,832 [INFO] client-10.20.205.79:52436 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:32,832 [INFO] client-10.20.204.52:56530 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:27:33,001 [INFO] client-10.20.205.79:52436 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:33,655 [INFO] client-10.20.205.79:52436 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:33,889 [INFO] client-10.20.204.52:56530 — [mayank] CMD: STOP []
+2026-04-10 15:27:34,466 [INFO] client-10.20.205.79:52436 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:34,471 [INFO] client-10.20.205.79:52436 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:44,441 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:45,259 [INFO] client-10.20.204.52:56530 — [mayank] CMD: QUEUE_LIST []
+2026-04-10 15:27:47,474 [INFO] client-10.20.204.52:56530 — [mayank] CMD: STOP []
+2026-04-10 15:27:49,857 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:27:50,834 [INFO] stream-mayank-vaadi_pulla_vaadi — [mayank] Auto-playing next: linkin-park_in-the-end
+2026-04-10 15:27:51,505 [INFO] client-10.20.204.52:56530 — [mayank] CMD: STOP []
+2026-04-10 15:27:55,156 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['linkin-park_in-the-end']
+2026-04-10 15:28:08,477 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:28:13,844 [INFO] client-10.20.204.52:56530 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:28:17,290 [INFO] client-10.20.204.52:56530 — Disconnected 10.20.204.52:56530 (user=mayank)
+2026-04-10 15:32:20,699 [INFO] client-10.20.205.79:52436 — Disconnected 10.20.205.79:52436 (user=mayank)
+2026-04-10 15:33:03,404 [INFO] client-10.20.205.79:51526 — Connection from 10.20.205.79:51526
+2026-04-10 15:33:03,404 [INFO] MainThread — Spawned thread for 10.20.205.79:51526 (active=1)
+2026-04-10 15:33:03,794 [INFO] client-10.20.205.79:51526 — User 'mayank' authenticated (LOGIN) from 10.20.205.79:51526
+2026-04-10 15:33:05,122 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:33:13,938 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_SONGS ['HipHop']
+2026-04-10 15:33:47,924 [INFO] client-10.20.205.79:51526 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:33:50,787 [INFO] client-10.20.205.79:51526 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:34:22,232 [INFO] client-10.20.205.79:51526 — [mayank] CMD: PLAY ['vaadi_pulla_vaadi']
+2026-04-10 15:34:26,187 [INFO] client-10.20.205.79:51526 — [mayank] CMD: PAUSE []
+2026-04-10 15:34:47,748 [INFO] client-10.20.205.79:51526 — [mayank] CMD: STOP []
+2026-04-10 15:34:53,451 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_SONGS ['Jazz']
+2026-04-10 15:35:40,021 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 15:35:41,476 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:35:43,630 [INFO] client-10.20.205.79:51526 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:35:56,164 [INFO] client-10.20.204.52:56572 — Connection from 10.20.204.52:56572
+2026-04-10 15:35:56,164 [INFO] MainThread — Spawned thread for 10.20.204.52:56572 (active=2)
+2026-04-10 15:35:56,554 [INFO] client-10.20.204.52:56572 — User 'mayank' authenticated (LOGIN) from 10.20.204.52:56572
+2026-04-10 15:35:57,559 [INFO] client-10.20.204.52:56572 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:36:03,402 [INFO] client-10.20.204.52:56572 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:36:04,217 [INFO] client-10.20.204.52:56572 — [mayank] CMD: LIST_SONGS ['Pop']
+2026-04-10 15:36:05,858 [INFO] client-10.20.204.52:56572 — [mayank] CMD: PLAY ['beethoven']
+2026-04-10 15:36:39,137 [INFO] client-10.20.204.52:56572 — [mayank] CMD: STOP []
+2026-04-10 15:36:39,370 [INFO] MainThread — Server shutting down…
+2026-04-10 15:36:41,902 [INFO] MainThread — 🎵  Music Streaming Server listening on 0.0.0.0:9443 (TLS)
+2026-04-10 15:36:58,930 [INFO] client-10.20.205.79:56993 — Connection from 10.20.205.79:56993
+2026-04-10 15:36:58,930 [INFO] MainThread — Spawned thread for 10.20.205.79:56993 (active=1)
+2026-04-10 15:36:59,327 [INFO] client-10.20.205.79:56993 — User 'mayank' authenticated (LOGIN) from 10.20.205.79:56993
+2026-04-10 15:37:00,448 [INFO] client-10.20.205.79:56993 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:37:00,448 [INFO] client-10.20.205.79:56993 — [mayank] CMD: LIST_CATEGORIES []
+2026-04-10 15:37:02,795 [INFO] client-10.20.205.79:56993 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:37:02,795 [INFO] client-10.20.205.79:56993 — [mayank] CMD: LIST_SONGS ['LoFi']
+2026-04-10 15:37:05,671 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:37:05,672 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:37:07,404 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:37:07,405 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:38:07,616 [INFO] client-10.20.205.79:56993 — [mayank] CMD: STOP []
+2026-04-10 15:38:07,618 [INFO] client-10.20.205.79:56993 — [mayank] CMD: STOP []
+2026-04-10 15:38:13,245 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:38:13,245 [INFO] client-10.20.205.79:56993 — [mayank] CMD: PLAY ['lofi']
+2026-04-10 15:38:21,949 [INFO] client-10.20.205.79:56993 — [mayank] CMD: STOP []
+2026-04-10 15:38:21,951 [INFO] client-10.20.205.79:56993 — [mayank] CMD: STOP []
